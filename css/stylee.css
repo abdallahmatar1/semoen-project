@@ -1,0 +1,711 @@
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  text-transform: capitalize;
+  line-height: 1.4;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  width: 100%;
+  height: 100%;
+  color: #333;
+}
+img {
+  display: block;
+  width: 100%;
+}
+a {
+  color: inherit;
+}
+
+:root {
+  --main-color: rgb(32, 201, 151);
+  --main-padding: 70px;
+}
+.container {
+  padding: 0 1rem;
+  margin: auto;
+  width: 100%;
+}
+
+@media screen and (min-width: 576px) {
+  .container {
+    width: 570px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .container {
+    width: 768px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .container {
+    width: 992px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .container {
+    width: 1200px;
+  }
+}
+
+@media screen and (min-width: 1400px) {
+  .container {
+    width: 1400px;
+  }
+}
+
+/* =============== title =========== */
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin: 50px 0;
+}
+.title p {
+  position: absolute;
+  font-size: 30px;
+}
+
+.title p::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 1px;
+  background-color: var(--main-color);
+}
+
+.title h2 {
+  font-size: 120px;
+  color: #aaa;
+  opacity: 0.4;
+}
+
+/* ===============  End title=========== */
+
+/* =========navbar====== */
+.navbar {
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+  z-index: 99999999;
+}
+.navbar .container .menu a:hover {
+  color: var(--main-color);
+}
+.navbar .container .menu a {
+  transition: color 0.5s;
+}
+
+.navbar .container {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .container .menu {
+  display: flex;
+  color: #ffffff;
+  gap: 15px;
+  margin: auto;
+}
+
+/* ================= End Navbar=========== */
+
+/* ===============landing =================*/
+#landing {
+  background-image: url(../images/home.jpg);
+  background-size: cover;
+  height: 100vh;
+  background-position: center;
+}
+#landing .layer {
+  background-color: rgba(0, 0, 0, 0.378);
+}
+
+#landing .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+  flex-direction: column;
+  font-size: 25px;
+}
+
+#landing .container .text {
+  color: #fff;
+}
+#landing .container .text a {
+  display: inline-block;
+  margin: 15px;
+  padding: 15px 25px;
+  border: 2px solid var(--main-color);
+  border-radius: 50px;
+  transition: all 0.5s;
+}
+#landing .container .text a:hover {
+  background-color: var(--main-color);
+  color: #fff;
+}
+
+#landing .go-down {
+  transform: translateY(-40px);
+  opacity: 0;
+  animation: bounce 1.2s linear infinite;
+}
+
+@keyframes bounce {
+  50% {
+    transform: translateY(-20px);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-5px);
+    opacity: 1;
+  }
+}
+
+@keyframes type {
+  0% {
+    content: "P";
+  }
+  3% {
+    content: "Ph";
+  }
+  6% {
+    content: "Pho";
+  }
+  9% {
+    content: "Phot";
+  }
+  12% {
+    content: "Photo";
+  }
+  15% {
+    content: "Photog";
+  }
+  18% {
+    content: "Photogr";
+  }
+  21% {
+    content: "Photograp";
+  }
+  24% {
+    content: "Photograph";
+  }
+  27% {
+    content: "Photographe";
+  }
+  30% {
+    content: "Photographer";
+  }
+  33% {
+    content: "Photographe";
+  }
+  36% {
+    content: "Photograph";
+  }
+  39% {
+    content: "Photograp";
+  }
+  42% {
+    content: "Photogra";
+  }
+  45% {
+    content: "Photogr";
+  }
+  47% {
+    content: "Photog";
+  }
+  49% {
+    content: "Photo";
+  }
+  52% {
+    content: "Phot";
+  }
+  55% {
+    content: "Pho";
+  }
+  58% {
+    content: "Ph";
+  }
+  61% {
+    content: "P";
+  }
+  64% {
+    content: "P";
+  }
+  67% {
+    content: "D";
+  }
+  70% {
+    content: "De";
+  }
+  73% {
+    content: "Des";
+  }
+  76% {
+    content: "Desi";
+  }
+  79% {
+    content: "Desig";
+  }
+  82% {
+    content: "Design";
+  }
+  85% {
+    content: "Designe";
+  }
+  88% {
+    content: "Designer";
+  }
+  91% {
+    content: "Designe";
+  }
+  92% {
+    content: "Design";
+  }
+  94% {
+    content: "Desig";
+  }
+  96% {
+    content: "Desi";
+  }
+  98% {
+    content: "Des";
+  }
+  99% {
+    content: "De";
+  }
+  100% {
+    content: "D";
+  }
+}
+/*===================== End landing========== */
+
+/*===================== About ========== */
+#about {
+  padding: var(--main-padding) 0;
+}
+
+#about .about-area {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 30px;
+}
+#about .about-area .about-text {
+  width: calc(70% - 30px);
+}
+#about .about-area .about-info {
+  width: 30%;
+}
+#about .about-area .about-text span {
+  color: var(--main-color);
+}
+#about .about-area .about-text h3 {
+  font-size: 30px;
+}
+#about .about-area .about-text p {
+  padding: 15px 0;
+}
+
+#about .about-area .about-info li {
+  padding: 6px 0;
+}
+
+#about .about-area .about-info li:not(:last-child) {
+  border-bottom: 1px dashed rgb(170, 170, 170, 0.51);
+}
+#about .about-area .about-info a {
+  display: inline-block;
+  padding: 15px 35px;
+  margin-top: 20px;
+  border-radius: 50px;
+  border: 2px solid var(--main-color);
+  background-color: var(--main-color);
+  color: #fff;
+  transition: 0.5s;
+}
+#about .about-area .about-info a:hover {
+  background-color: rgb(3, 79, 54);
+}
+#about .about-area .about-info ul li span {
+  color: #000000;
+}
+#about .counter {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+#about .counter .item {
+  padding: 20px;
+  font-size: 40px;
+  color: #aaa;
+}
+#about .counter .item:not(:last-child) {
+  border-right: 1px dashed #33333367;
+}
+/*===================== End About========== */
+
+/*===================== what i do ========== */
+.services {
+  padding: 5rem 0;
+  background-color: rgb(248, 249, 250);
+}
+
+.services .services-area {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 2.5rem;
+}
+
+.services .services-area .card {
+  width: calc((100% - 2.5rem) / 2);
+  display: flex;
+  gap: 1.25rem;
+}
+
+.services .services-area .card h3 {
+  font-size: 1.875rem;
+  line-height: 1;
+  font-weight: 500;
+}
+
+.services .services-area .card .card-icon {
+  flex-shrink: 0;
+  width: 4.375rem;
+  height: 4.375rem;
+  border-radius: 0.3125rem;
+  background-color: #fff;
+  color: #20c997;
+  box-shadow: 0 0 0.3125rem rgb(0 0 0 / 0.7);
+  font-size: 1.5625rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.services .services-area .card p {
+  padding: 0.625rem 0;
+  width: 80%;
+}
+
+/*===================== End what i do ========== */
+
+/* ===========  Resume ===================== */
+#Resume {
+  padding-block: var(--main-padding);
+}
+#Resume .resume-area {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 30px;
+}
+#Resume .resume-area .item {
+  width: calc((100%-30px) / 2);
+  border: 1px solid rgba(170, 170, 170, 0.51);
+  padding: 10px;
+  border-radius: 10px;
+}
+#Resume .resume-area .item span {
+  background-color: var(--main-color);
+  border-radius: inherit;
+  color: #fff;
+  font-size: 0.875rem;
+  padding: 5px 10px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+#Resume .resume-area .item p.University {
+  padding-block: 15px;
+  color: tomato;
+  font-size: 14px;
+}
+
+#Resume .skils h2 {
+  padding-block: 20px;
+}
+
+#Resume .skils .skils-area {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 30px;
+}
+#Resume .skils .skils-area .item {
+  width: calc((100% - 30px) / 2);
+}
+#Resume .skils .text {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#Resume .skils .skils-area .progress {
+  border-radius: 3.125rem;
+  overflow: hidden;
+  background-color: #aaa;
+  height: 0.5rem;
+}
+.skils .skils-area .inner-porg {
+  height: 100%;
+  background-color: #20c997;
+}
+.skils a.down {
+  display: block;
+  width: fit-content;
+  margin: 1.875rem auto;
+  border: 0.125rem solid #222;
+  padding: 0.9375rem 1.875rem;
+  border-radius: 3.125rem;
+  color: #222;
+  font-weight: 700;
+  font-size: 1.25rem;
+  transition: color 0.5s, background-color 0.5s;
+}
+.skils a.down:hover {
+  background-color: #222;
+  color: #fff;
+}
+
+/* =========== End Resume ===================== */
+
+#portifolio {
+  padding-block: var(--main-padding);
+  background-color: var();
+}
+
+#portifolio .nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+
+  margin-bottom: 50px;
+}
+#portifolio .nav a.active {
+  color: var(--main-color);
+  position: relative;
+}
+
+#portifolio .nav a.active::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  height: 1px;
+  width: 100%;
+  background-color: var(--main-color);
+}
+
+#portifolio .gallary {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 30px;
+}
+
+#portifolio .gallary .col {
+  width: calc((100% - 30px) / 3);
+}
+
+#portifolio .gallary .col .item {
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+#portifolio .gallary .col .item .image {
+  position: relative;
+}
+
+#portifolio .gallary .col .item .image .layer {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.493);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: #fff;
+  opacity: 0;
+  transition: 0.5s;
+}
+#portifolio .gallary .col .item .image:hover .layer {
+  opacity: 1;
+}
+
+#portifolio .gallary .col .item .image img {
+  transition: 0.5s 0.5s;
+}
+#portifolio .gallary .col .item .image:hover img {
+  filter: blur(10px);
+  transform: scale(1.2);
+}
+
+#client {
+  padding: var(--main-padding);
+}
+#client .client-area {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 30px;
+}
+
+#client .client-area .client {
+  width: calc((100% - 30px) / 2);
+  background-color: rgb(248, 249, 250);
+  padding: 20px;
+  border-radius: 10px;
+}
+#client .client-area .client .client-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+#client .client-area .client .client-info img {
+  width: 60px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+#client .stars {
+  display: flex;
+  gap: 10px;
+  color: gold;
+}
+
+#client .bulets {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+#client .bulets span {
+  width: 1 0px;
+  height: 10px;
+  background-color: gray;
+  border-radius: 50%;
+}
+#client .bulets span.active {
+  background-color: var(--main-color);
+  outline: 1px solid var(--main-color);
+  outline-offset: 5px;
+}
+
+.contact {
+  padding: 5rem 0;
+  background-color: rgb(248, 249, 250);
+}
+
+.contact .contact-area {
+  margin-top: 3.125rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 1.875rem;
+}
+
+.contact .address {
+  width: 30%;
+}
+
+.contact .address address {
+  font-style: normal;
+  padding-bottom: 1.25rem;
+}
+
+.contact h3 {
+  padding: 1.25rem 0;
+  font-size: 1.875rem;
+  font-weight: 500;
+}
+
+.contact .contact-data {
+  width: calc(70% - 2.5rem);
+}
+
+.contact .info li {
+  padding-bottom: 1.25rem;
+}
+
+.contact .info li i {
+  color: var(--main-color);
+}
+
+.contact .info li a {
+  font-size: 0.8125rem;
+  color: var(--main-color);
+}
+
+.contact form {
+  display: flex;
+  justify-content: space-between;
+  row-gap: 1.875rem;
+  flex-wrap: wrap;
+}
+
+.contact form :is(input, textarea) {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  border-radius: 0.3125rem;
+  border: 0.0625rem solid #bce4d8;
+}
+
+.contact form :is(input, textarea):focus {
+  outline: none;
+  border-color: var(--main-color);
+}
+
+.contact form textarea {
+  resize: vertical;
+  height: 10rem;
+}
+
+.contact form input:nth-child(-n + 2) {
+  width: calc((100% - 1.875rem) / 2);
+}
+
+.contact form button {
+  border: unset;
+  background-color: var(--main-color);
+  color: #fff;
+  padding: 0.9375rem 2.8125rem;
+  border-radius: 3.125rem;
+  box-shadow: 0 0 0.625rem rgb(0 0 0 / 0.7);
+  font-size: 1.25rem;
+  cursor: pointer;
+  margin: 1.25rem auto;
+  transition: background-color 0.5s;
+}
+
+.contact form button:hover {
+  background-color: #11523e;
+}

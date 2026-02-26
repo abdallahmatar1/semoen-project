@@ -613,11 +613,11 @@ a {
   background-color: gray;
   border-radius: 50%;
 }
-#client .bulets span.active {
+/* #client .bulets span.active {
   background-color: var(--main-color);
   outline: 1px solid var(--main-color);
   outline-offset: 5px;
-}
+} */
 
 .contact {
   padding: 5rem 0;
